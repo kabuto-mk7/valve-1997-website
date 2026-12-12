@@ -4,7 +4,7 @@ import http.server
 import socketserver
 from pathlib import Path
 
-ROOT = Path("/opt/data/profiles/k3m/archive/valvesoftware.com")
+ROOT = Path(__file__).resolve().parent.parent
 PORT = 8000
 
 class Handler(http.server.SimpleHTTPRequestHandler):
